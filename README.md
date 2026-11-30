@@ -62,7 +62,7 @@ No Windows PowerShell, configure as variáveis e execute:
 $env:APP_ADMIN_USERNAME="admin"
 $env:APP_ADMIN_PASSWORD="DefinaUmaSenhaForte"
 $env:APP_ADMIN_EMAIL="admin@seudominio.com"
-$env:JWT_SECRET="defina-uma-chave-secreta-com-pelo-menos-64-caracteres"
+$env:JWT_SECRET=""
 .mvnw.cmd spring-boot:run
 ```
 
